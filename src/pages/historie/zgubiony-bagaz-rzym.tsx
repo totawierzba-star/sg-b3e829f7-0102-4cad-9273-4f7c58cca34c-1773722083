@@ -10,6 +10,10 @@ export default function ZgubionyBagazRzym() {
         title="Zgubiony bagaż w Rzymie – weekend bez ubrań"
         description="Historia weekendowej podróży do Rzymu, która zaczęła się od zgubionych walizek. Jak przetrwać bez bagażu i co zrobić w takiej sytuacji?"
         image="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80"
+        url="https://flystories.info/historie/zgubiony-bagaz-rzym"
+        type="article"
+        publishedTime="2026-01-05T14:00:00Z"
+        author="FlyStories Team"
       />
       
       <div className="min-h-screen bg-white">

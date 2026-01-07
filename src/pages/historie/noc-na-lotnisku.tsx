@@ -12,6 +12,10 @@ export default function NocNaLotnisku() {
         title="Najgorsze lotniskowe noce w Europie – historie podróżnych"
         description="Zbiór autentycznych historii o spaniu na lotniskach. Od metalowych ławek w Luton po zimne podłogi w Bergamo. Survival w terminalu."
         image="https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=800&q=80"
+        url="https://flystories.info/historie/noc-na-lotnisku"
+        type="article"
+        publishedTime="2026-01-06T12:00:00Z"
+        author="FlyStories Team"
       />
       
       <div className="min-h-screen bg-slate-50">

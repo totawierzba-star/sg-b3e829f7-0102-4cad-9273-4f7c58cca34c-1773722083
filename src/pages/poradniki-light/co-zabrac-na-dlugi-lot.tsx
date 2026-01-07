@@ -10,6 +10,10 @@ export default function CoZabracNaDlugiLot() {
         title="Co zabrać na długi lot? Lista niezbędników - FlyStories.info"
         description="Komfort w klasie ekonomicznej jest możliwy. Lista rzeczy, które uratują Cię podczas 10-godzinnego lotu."
         image="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80"
+        url="https://flystories.info/poradniki-light/co-zabrac-na-dlugi-lot"
+        type="article"
+        publishedTime="2026-01-03T14:00:00Z"
+        author="FlyStories Team"
       />
       
       <div className="min-h-screen bg-white">

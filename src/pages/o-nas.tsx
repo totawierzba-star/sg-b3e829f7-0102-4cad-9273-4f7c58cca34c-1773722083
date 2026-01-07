@@ -9,6 +9,7 @@ export default function AboutPage() {
       <SEO 
         title="O nas - FlyStories.info"
         description="Misja FlyStories: budujemy społeczność świadomych podróżnych. Poznaj naszą historię i cel."
+        url="https://flystories.info/o-nas"
       />
       
       <div className="min-h-screen bg-white">

@@ -41,6 +41,7 @@ export default function Home() {
         title="FlyStories.info - Prawdziwe historie z podróży lotniczych"
         description="Emocjonujące opowieści, doświadczenia i ciekawostki z lotnisk i samolotów. Blog lifestylowy o podróżach, opóźnieniach i przygodach w powietrzu."
         image="/og-image.png"
+        url="https://flystories.info"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-sky-50 via-white to-blue-50">

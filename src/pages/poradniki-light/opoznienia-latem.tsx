@@ -10,6 +10,10 @@ export default function OpoznieniaLatem() {
         title="Dlaczego linie lotnicze tak często się spóźniają latem?"
         description="Analiza przyczyn letnich opóźnień: strajki, pogoda i przeciążenie infrastruktury. Dowiedz się, co dzieje się za kulisami."
         image="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=800&q=80"
+        url="https://flystories.info/poradniki-light/opoznienia-latem"
+        type="article"
+        publishedTime="2026-01-02T10:00:00Z"
+        author="FlyStories Team"
       />
       
       <div className="min-h-screen bg-white">

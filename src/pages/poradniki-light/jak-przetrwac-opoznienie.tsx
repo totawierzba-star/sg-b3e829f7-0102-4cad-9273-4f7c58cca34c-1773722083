@@ -10,6 +10,10 @@ export default function JakPrzetrwacOpoznienie() {
         title="Jak przetrwać opóźnienie na lotnisku i nie zwariować - FlyStories.info"
         description="Praktyczny poradnik survivalowy. Co robić, gdy tablica odlotów świeci na czerwono. Jedzenie, internet i prawa pasażera."
         image="https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=800&q=80"
+        url="https://flystories.info/poradniki-light/jak-przetrwac-opoznienie"
+        type="article"
+        publishedTime="2026-01-04T10:00:00Z"
+        author="FlyStories Team"
       />
       
       <div className="min-h-screen bg-white">

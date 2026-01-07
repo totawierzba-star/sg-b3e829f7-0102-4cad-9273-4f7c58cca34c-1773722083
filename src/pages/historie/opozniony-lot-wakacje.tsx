@@ -12,6 +12,10 @@ export default function OpoznionyLotBarcelona() {
         title="Mój lot do Barcelony był opóźniony o 5 godzin – tak wyglądał ten dzień"
         description="Historia o tym, jak wymarzone wakacje w Hiszpanii zaczęły się od koszmaru na lotnisku i jak odkryłam, że pasażer ma swoje prawa."
         image="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80"
+        url="https://flystories.info/historie/opozniony-lot-wakacje"
+        type="article"
+        publishedTime="2026-01-05T10:00:00Z"
+        author="Anna Kowalska"
       />
       
       <div className="min-h-screen bg-white">

@@ -10,6 +10,10 @@ export default function OdwolanyLotCoTeraz() {
         title="Odwołany lot – co teraz? Praktyczny przewodnik"
         description="Twój lot został odwołany? Sprawdź, co możesz zrobić, jakie masz prawa i jak uzyskać zwrot pieniędzy lub odszkodowanie."
         image="https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=800&q=80"
+        url="https://flystories.info/poradniki-light/odwolany-lot-co-teraz"
+        type="article"
+        publishedTime="2026-01-06T09:00:00Z"
+        author="FlyStories Team"
       />
       
       <div className="min-h-screen bg-white">
