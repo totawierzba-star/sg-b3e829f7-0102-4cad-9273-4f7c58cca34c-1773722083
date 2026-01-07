@@ -120,7 +120,10 @@ export default function Home() {
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
               {featuredStories.map((story) => (
-                <Link key={story.slug} href={`/historie/${story.slug}`}>
+                <Link 
+                  key={story.slug} 
+                  href={story.category === "Poradniki" ? `/poradniki-light/${story.slug}` : `/historie/${story.slug}`}
+                >
                   <Card className="h-full overflow-hidden hover:shadow-xl transition-all duration-300 group cursor-pointer border-slate-200">
                     <div className="relative h-56 overflow-hidden">
                       <img 
