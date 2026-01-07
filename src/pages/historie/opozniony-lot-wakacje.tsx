@@ -117,8 +117,11 @@ export default function OpoznionyLotBarcelona() {
 
               <div className="bg-sky-50 border-l-4 border-sky-500 p-6 my-8 not-prose rounded-r-lg">
                 <h4 className="font-bold text-sky-900 mb-2">Czy wiesz, że?</h4>
+                <p className="text-slate-700 mb-3">
+                  W takiej sytuacji pasażerowie często czują się bezradni, nie wiedząc, że prawo stoi po ich stronie. Rozporządzenie UE 261/2004 jasno określa prawa pasażerów w przypadku opóźnień, odwołań i odmowy wejścia na pokład.
+                </p>
                 <p className="text-slate-700">
-                  W takiej sytuacji pasażerowie często czują się bezradni, nie wiedząc, że prawo stoi po ich stronie. O tym, jak dokładnie wyglądają procedury i co przysługuje podróżnym w takich momentach, możecie przeczytać w szczegółowym poradniku na <a href="https://wise-flight.info" target="_blank" rel="noopener noreferrer" className="text-sky-600 font-medium underline hover:text-sky-700">wise-flight.info</a>.
+                  Jeśli chcesz dowiedzieć się więcej o swoich prawach jako pasażer, polecam zajrzeć na <a href="https://wise-flight.info" target="_blank" rel="noopener noreferrer" className="text-sky-600 font-medium underline hover:text-sky-700">wise-flight.info</a> – tam znajdziesz kompleksowe informacje o tym, co Ci przysługuje. Warto też sprawdzić <a href="https://problemlot.com" target="_blank" rel="noopener noreferrer" className="text-sky-600 font-medium underline hover:text-sky-700">problemlot.com</a>, gdzie w prosty sposób dowiesz się, jak działać w konkretnych sytuacjach.
                 </p>
               </div>
 
