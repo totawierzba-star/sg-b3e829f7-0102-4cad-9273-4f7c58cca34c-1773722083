@@ -12,7 +12,8 @@ export default function Historie() {
       excerpt: "Wakacje miały być wymarzone. Plaża, sangria, spacery po Las Ramblas. Ale zanim tam dotarłam, czekało mnie 5 godzin frustracji na lotnisku...",
       date: "2026-01-05",
       author: "Anna Kowalska",
-      image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80"
+      image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80",
+      readTime: "6 min"
     },
     {
       slug: "zgubiony-bagaz-rzym",
@@ -20,7 +21,8 @@ export default function Historie() {
       excerpt: "Weekend w Wiecznym Mieście miał być idealny. Ale moja walizka postanowiła polecieć przez Monachium, podczas gdy ja byłam w Rzymie...",
       date: "2026-01-05",
       author: "Kasia Wiśniewska",
-      image: "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80"
+      image: "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80",
+      readTime: "5 min"
     },
     {
       slug: "noc-na-lotnisku",
@@ -28,7 +30,8 @@ export default function Historie() {
       excerpt: "Zebraliśmy najciekawsze i najbardziej absurdalne historie od podróżnych, którzy spędzili noc na europejskich lotniskach...",
       date: "2026-01-03",
       author: "Michał Nowak",
-      image: "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=800&q=80"
+      image: "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=800&q=80",
+      readTime: "7 min"
     }
   ];
 
