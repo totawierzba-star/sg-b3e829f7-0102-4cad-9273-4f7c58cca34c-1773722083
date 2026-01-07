@@ -168,6 +168,18 @@ export default function NocNaLotnisku() {
                 <Link href="/o-nas">Opowiedz nam o tym</Link>
               </Button>
             </div>
+
+            <div className="mt-12 p-8 bg-gradient-to-br from-slate-900 to-slate-800 rounded-2xl text-white">
+              <h3 className="text-2xl font-bold mb-4">A gdyby coś poszło nie tak z Twoim lotem?</h3>
+              <p className="text-slate-300 mb-6 max-w-2xl">
+                Noc na lotnisku to jedno. Ale jeśli Twój lot był opóźniony lub odwołany, a linia nie zapewniła noclegu (choć powinna), możesz mieć prawo do odszkodowania. Nie pozwól, aby stracone godziny poszły na marne.
+              </p>
+              <Button size="lg" className="bg-white text-slate-900 hover:bg-slate-100 font-semibold">
+                <a href="https://claimwinger.com" target="_blank" rel="noopener noreferrer">
+                  Sprawdź swoje roszczenie
+                </a>
+              </Button>
+            </div>
           </article>
         </main>
 

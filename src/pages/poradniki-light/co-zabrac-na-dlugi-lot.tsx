@@ -91,6 +91,21 @@ export default function CoZabracNaDlugiLot() {
                   W samolocie bywa raz gorąco, raz lodowato. Ubierz się warstwowo. Duży szal może służyć jako dodatkowy koc. I na miłość boską – nie zdejmuj butów, jeśli nie masz czystych skarpetek!
                 </p>
               </div>
+
+              <div className="mt-12 p-8 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl border border-blue-100">
+                <h3 className="text-2xl font-bold text-slate-900 mb-4">📋 Jeden punkt, którego nie spakujesz: Twoje prawa</h3>
+                <p className="text-slate-700 mb-6">
+                  Możesz zabrać najlepsze słuchawki, najwygodniejszą poduszkę i ulubione przekąski. Ale jeśli lot się opóźni o kilka godzin, żaden gadżet tego nie naprawi. Dlatego warto wiedzieć, że opóźnienia i odwołania często kwalifikują się do odszkodowania 250-600 EUR.
+                </p>
+                <p className="text-slate-700 mb-6">
+                  Zachowaj kartę pokładową i dokumentację lotu. A jeśli coś pójdzie nie tak, sprawdź swoje roszczenie na <a href="https://claimwinger.com" target="_blank" rel="noopener noreferrer" className="text-blue-600 font-semibold hover:underline">ClaimWinger.com</a> – platforma, która walczy o Twoje prawa bez żadnych kosztów z góry.
+                </p>
+                <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white font-semibold">
+                  <a href="https://claimwinger.com" target="_blank" rel="noopener noreferrer">
+                    Poznaj swoje prawa pasażera
+                  </a>
+                </Button>
+              </div>
             </div>
           </article>
         </main>

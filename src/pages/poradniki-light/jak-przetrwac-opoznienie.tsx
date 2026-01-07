@@ -81,6 +81,21 @@ export default function JakPrzetrwacOpoznienie() {
                   <a href="https://claimwinger.com" target="_blank" rel="noopener noreferrer">Sprawdź czy należy Ci się kasa</a>
                 </Button>
               </div>
+
+              <div className="mt-12 p-8 bg-sky-50 rounded-2xl border border-sky-100">
+                <h3 className="text-xl font-bold text-slate-900 mb-4">💡 Pro tip dla mądrych podróżnych</h3>
+                <p className="text-slate-600 mb-6">
+                  Większość pasażerów nie wie, że opóźnienie to nie tylko strata czasu, ale często też realna kasa do odzyskania. Jeśli Twój lot miał 3+ godziny opóźnienia, możesz otrzymać od 250 do 600 EUR odszkodowania od linii lotniczej. To nie jest łaska, to prawo unijne.
+                </p>
+                <p className="text-slate-600 mb-6">
+                  Nie musisz walczyć z liniami lotniczymi samodzielnie. Platformy takie jak <a href="https://claimwinger.com" target="_blank" rel="noopener noreferrer" className="text-sky-600 font-semibold hover:underline">ClaimWinger</a> robią to za Ciebie – bez żadnych kosztów z góry. Płacisz tylko jeśli wygrają Twoją sprawę.
+                </p>
+                <Button size="lg" className="bg-sky-600 hover:bg-sky-700 text-white font-semibold w-full sm:w-auto">
+                  <a href="https://claimwinger.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
+                    Sprawdź darmowo swoje roszczenie
+                  </a>
+                </Button>
+              </div>
             </div>
           </article>
         </main>
