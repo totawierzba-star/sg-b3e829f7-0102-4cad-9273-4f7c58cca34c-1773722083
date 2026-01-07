@@ -4,34 +4,31 @@ import { Calendar, User, ArrowLeft } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
-export default function HistoriePage() {
+export default function Historie() {
   const stories = [
     {
       slug: "opozniony-lot-wakacje",
       title: "Mój lot do Barcelony był opóźniony o 5 godzin – tak wyglądał ten dzień",
-      excerpt: "Wakacje miały być wymarzone. Plaża, sangria, spacery po Las Ramblas. Ale zanim tam dotarłam, czekało mnie 5 godzin frustracji na lotnisku. Historia o tym, jak opóźniony lot zmienił moją perspektywę na prawa pasażerów.",
+      excerpt: "Wakacje miały być wymarzone. Plaża, sangria, spacery po Las Ramblas. Ale zanim tam dotarłam, czekało mnie 5 godzin frustracji na lotnisku...",
       date: "2026-01-05",
       author: "Anna Kowalska",
-      image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80",
-      readTime: "8 min"
+      image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80"
+    },
+    {
+      slug: "zgubiony-bagaz-rzym",
+      title: "Zgubiony bagaż w Rzymie – weekend bez ubrań",
+      excerpt: "Weekend w Wiecznym Mieście miał być idealny. Ale moja walizka postanowiła polecieć przez Monachium, podczas gdy ja byłam w Rzymie...",
+      date: "2026-01-05",
+      author: "Kasia Wiśniewska",
+      image: "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80"
     },
     {
       slug: "noc-na-lotnisku",
       title: "Najgorsze lotniskowe noce w Europie – historie podróżnych",
-      excerpt: "Zebraliśmy najciekawsze i najbardziej absurdalne historie od podróżnych, którzy spędzili noc na europejskich lotniskach. Od spania na metalowych ławkach w Bergamo po nocną podróż po zamkniętym terminalu w Lizbonie.",
+      excerpt: "Zebraliśmy najciekawsze i najbardziej absurdalne historie od podróżnych, którzy spędzili noc na europejskich lotniskach...",
       date: "2026-01-03",
       author: "Michał Nowak",
-      image: "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=800&q=80",
-      readTime: "10 min"
-    },
-    {
-      slug: "opoznienia-latem",
-      title: "Dlaczego linie lotnicze tak często się spóźniają latem?",
-      excerpt: "Letnie miesiące to szczyt sezonu wakacyjnego, ale to również czas największych opóźnień. Co się dzieje za kulisami lotnictwa, gdy temperatura rośnie, a lotniska pękają w szwach?",
-      date: "2026-01-01",
-      author: "Kasia Wiśniewska",
-      image: "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=800&q=80",
-      readTime: "7 min"
+      image: "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=800&q=80"
     }
   ];
 

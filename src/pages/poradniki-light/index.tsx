@@ -14,6 +14,13 @@ export default function PoradnikiPage() {
       image: "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=800&q=80"
     },
     {
+      slug: "odwolany-lot-co-teraz",
+      title: "Odwołany lot – co teraz? Praktyczny przewodnik",
+      excerpt: "Twój lot został odwołany? Sprawdź, co możesz zrobić, jakie masz prawa i jak uzyskać zwrot pieniędzy lub odszkodowanie.",
+      readTime: "8 min",
+      image: "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=800&q=80"
+    },
+    {
       slug: "jak-przetrwac-opoznienie",
       title: "Jak przetrwać opóźnienie na lotnisku i nie zwariować",
       excerpt: "Praktyczny poradnik survivalowy. Co robić, gdzie zjeść i jak zadbać o swój komfort, gdy tablica odlotów świeci na czerwono.",
