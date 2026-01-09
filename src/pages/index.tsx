@@ -25,12 +25,12 @@ export default function Home() {
       category: "Historie"
     },
     {
-      slug: "opoznienia-latem",
-      title: "Dlaczego linie lotnicze tak często się spóźniają latem?",
-      excerpt: "Letnie miesiące to szczyt sezonu wakacyjnego, ale to również czas największych opóźnień. Co się dzieje za kulisami lotnictwa?",
-      date: "2026-01-01",
-      author: "Kasia Wiśniewska",
-      image: "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=800&q=80",
+      slug: "jak-odzyskac-pieniadze-za-loty",
+      title: "Jak pasażerowie naprawdę odzyskują pieniądze za opóźnione i anulowane loty",
+      excerpt: "Coraz więcej podróżnych odkrywa, że mogą otrzymać 250–600 euro rekompensaty za opóźnione lub anulowane loty. Dowiedz się, jak działa ten proces w praktyce i dlaczego warto znać swoje prawa.",
+      date: "2026-01-09",
+      author: "FlyStories Team",
+      image: "https://images.unsplash.com/photo-1556388158-158ea5ccacbd?w=800&q=80",
       category: "Poradniki"
     }
   ];

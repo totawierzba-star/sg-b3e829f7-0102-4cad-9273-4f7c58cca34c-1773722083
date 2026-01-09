@@ -7,6 +7,13 @@ import { Button } from "@/components/ui/button";
 export default function PoradnikiPage() {
   const guides = [
     {
+      slug: "jak-odzyskac-pieniadze-za-loty",
+      title: "Jak pasażerowie naprawdę odzyskują pieniądze za opóźnione i anulowane loty w 2026 roku",
+      excerpt: "Coraz więcej podróżnych odkrywa, że mogą otrzymać 250–600 euro rekompensaty za opóźnione lub anulowane loty. Dowiedz się, jak działa ten proces w praktyce.",
+      readTime: "8 min",
+      image: "https://images.unsplash.com/photo-1556388158-158ea5ccacbd?w=800&q=80"
+    },
+    {
       slug: "opoznienia-latem",
       title: "Dlaczego linie lotnicze tak często się spóźniają latem?",
       excerpt: "Analiza przyczyn letnich opóźnień: strajki, pogoda i przeciążenie infrastruktury. Dowiedz się, dlaczego Twój wakacyjny lot może się opóźnić.",
