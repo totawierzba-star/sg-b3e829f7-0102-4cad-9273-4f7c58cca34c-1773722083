@@ -14,6 +14,13 @@ export default function PoradnikiPage() {
       image: "https://images.unsplash.com/photo-1556388158-158ea5ccacbd?w=800&q=80"
     },
     {
+      slug: "5-uslug-dla-podroznikow",
+      title: "5 usług, które naprawdę ułatwiają życie nowoczesnym podróżnikom",
+      excerpt: "Od odzyskiwania odszkodowań po zarządzanie zmianami w podróży - poznaj narzędzia, które każdy pasażer latający regularnie powinien znać.",
+      readTime: "6 min",
+      image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80"
+    },
+    {
       slug: "opoznienia-latem",
       title: "Dlaczego linie lotnicze tak często się spóźniają latem?",
       excerpt: "Analiza przyczyn letnich opóźnień: strajki, pogoda i przeciążenie infrastruktury. Dowiedz się, dlaczego Twój wakacyjny lot może się opóźnić.",
