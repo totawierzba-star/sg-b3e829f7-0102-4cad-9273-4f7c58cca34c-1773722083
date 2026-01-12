@@ -121,9 +121,21 @@ export default function NocNaLotnisku() {
                 <CardContent className="p-8 text-center">
                   <Coffee className="w-12 h-12 text-sky-600 mx-auto mb-4" />
                   <h3 className="text-xl font-bold text-slate-900 mb-2">Dlaczego w ogóle tam śpimy?</h3>
-                  <p className="text-slate-600 mb-6 max-w-xl mx-auto">
+                  <p className="text-slate-600 mb-4 max-w-xl mx-auto">
                     Często wynika to z opóźnionych lotów przesiadkowych, o których linie informują w ostatniej chwili. 
                     Jeśli Twój lot został przesunięty na następny dzień, linia lotnicza ma obowiązek zapewnić Ci nocleg w hotelu.
+                  </p>
+                  <p className="text-slate-600 mb-6 max-w-xl mx-auto text-sm">
+                    Czasami dochodzi do masowych opóźnień, jak podczas{" "}
+                    <a 
+                      href="https://rekompensatalot.info/paraliz-lotniska-amsterdam" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="text-sky-600 hover:text-sky-700 underline font-medium"
+                    >
+                      paraliżu lotniska Amsterdam
+                    </a>
+                    , gdzie tysiące pasażerów musiało szukać miejsca do spania.
                   </p>
                   <Button variant="outline" className="border-sky-600 text-sky-600 hover:bg-sky-100">
                     <a href="https://wise-flight.info" target="_blank" rel="noopener noreferrer">

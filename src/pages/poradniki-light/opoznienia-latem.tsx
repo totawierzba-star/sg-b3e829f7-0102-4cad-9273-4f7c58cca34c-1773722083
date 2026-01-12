@@ -69,6 +69,18 @@ export default function OpoznieniaLatem() {
               <p>
                 Wyobraź sobie autostradę w godzinach szczytu. Teraz przenieś to na niebo. W Europie przestrzeń powietrzna jest ograniczona. W szczycie sezonu wakacyjnego liczba samolotów drastycznie rośnie. Kontrolerzy ruchu lotniczego muszą zachować bezpieczne odstępy między maszynami, co często oznacza, że Twój samolot musi "czekać w kolejce" na start lub lądowanie.
               </p>
+              <p>
+                Przykładem skrajnego przeciążenia był{" "}
+                <a 
+                  href="https://rekompensatalot.info/paraliz-lotniska-amsterdam" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-sky-600 hover:text-sky-700 underline font-medium"
+                >
+                  paraliż lotniska Amsterdam
+                </a>
+                , gdzie problemy kadrowe i techniczne doprowadziły do masowych opóźnień i anulacji lotów.
+              </p>
 
               <div className="flex items-start gap-4 p-4 bg-slate-50 rounded-lg not-prose border border-slate-200 my-8">
                 <Users className="w-8 h-8 text-sky-600 flex-shrink-0 mt-1" />
