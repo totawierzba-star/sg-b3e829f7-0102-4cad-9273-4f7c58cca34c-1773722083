@@ -16,6 +16,24 @@ export default function Historie() {
       readTime: "6 min"
     },
     {
+      slug: "zgubiony-bagaz-historia",
+      title: "Zgubiony bagaż dzień przed ślubem – jak przeżyłam najgorszy koszmar panny młodej",
+      excerpt: "Suknia ślubna, buty, biżuteria – wszystko spakowane w jednej walizce. A walizka? Gdzieś między Warszawą a Santorini...",
+      date: "2026-01-29",
+      author: "Karolina Wiśniewska",
+      image: "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=800&q=80",
+      readTime: "8 min"
+    },
+    {
+      slug: "24h-z-dziecmi-na-lotnisku",
+      title: "Jak przetrwałam 24 godziny na lotnisku z dwójką małych dzieci",
+      excerpt: "Odwołany lot. Brak hotelu. I dwójka dzieci w wieku 3 i 5 lat. Oto mój survival guide, którego nie znajdziesz w poradnikach...",
+      date: "2026-01-29",
+      author: "Magdalena Nowak",
+      image: "https://images.unsplash.com/photo-1488085061387-422e29b40080?w=800&q=80",
+      readTime: "9 min"
+    },
+    {
       slug: "zgubiony-bagaz-rzym",
       title: "Zgubiony bagaż w Rzymie – weekend bez ubrań",
       excerpt: "Weekend w Wiecznym Mieście miał być idealny. Ale moja walizka postanowiła polecieć przez Monachium, podczas gdy ja byłam w Rzymie...",

@@ -7,6 +7,27 @@ import { Button } from "@/components/ui/button";
 export default function PoradnikiPage() {
   const guides = [
     {
+      slug: "najgorsze-przesiadki-europa",
+      title: "Najgorsze przesiadki w Europie – których lotnisk unikać (ranking 2026)",
+      excerpt: "Frankfurt, Heathrow czy może Charles de Gaulle? Sprawdź ranking najbardziej problematycznych lotnisk przesiadkowych i dowiedz się, czego możesz się spodziewać.",
+      readTime: "10 min",
+      image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80"
+    },
+    {
+      slug: "ubezpieczenie-podrozne-czy-warto",
+      title: "Czy opłaca się brać ubezpieczenie podróżne? Policzyłem na swoich lotach",
+      excerpt: "Wydałem 2400 zł na ubezpieczenia w ciągu 3 lat. Czy to miało sens? Szczera analiza kosztów, praw pasażera i tego, kiedy ubezpieczenie jest (nie)potrzebne.",
+      readTime: "11 min",
+      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80"
+    },
+    {
+      slug: "odwolany-lot-co-teraz",
+      title: "Odwołany lot w dzień wyjazdu – jak uratowałem wakacje (praktyczny plan)",
+      excerpt: "Mój lot został anulowany 6 godzin przed wylotem. Oto krok po kroku, jak uratowałem rodzinne wakacje i dostałem 1800 EUR odszkodowania.",
+      readTime: "8 min",
+      image: "https://images.unsplash.com/photo-1488085061387-422e29b40080?w=800&q=80"
+    },
+    {
       slug: "jak-odzyskac-pieniadze-za-loty",
       title: "Jak pasażerowie naprawdę odzyskują pieniądze za opóźnione i anulowane loty w 2026 roku",
       excerpt: "Coraz więcej podróżnych odkrywa, że mogą otrzymać 250–600 euro rekompensaty za opóźnione lub anulowane loty. Dowiedz się, jak działa ten proces w praktyce.",
@@ -26,13 +47,6 @@ export default function PoradnikiPage() {
       excerpt: "Analiza przyczyn letnich opóźnień: strajki, pogoda i przeciążenie infrastruktury. Dowiedz się, dlaczego Twój wakacyjny lot może się opóźnić.",
       readTime: "7 min",
       image: "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=800&q=80"
-    },
-    {
-      slug: "odwolany-lot-co-teraz",
-      title: "Odwołany lot – co teraz? Praktyczny przewodnik",
-      excerpt: "Twój lot został odwołany? Sprawdź, co możesz zrobić, jakie masz prawa i jak uzyskać zwrot pieniędzy lub odszkodowanie.",
-      readTime: "8 min",
-      image: "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=800&q=80"
     },
     {
       slug: "jak-przetrwac-opoznienie",
